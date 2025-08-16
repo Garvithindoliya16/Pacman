@@ -1,0 +1,101 @@
+body {
+    text-align: center;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-color: black;
+    background-image:url("https://t4.ftcdn.net/jpg/04/61/47/03/360_F_461470323_6TMQSkCCs9XQoTtyer8VCsFypxwRiDGU.jpg");
+    opacity: 90%;
+}
+
+#board {
+    background-color: black;
+
+}
+
+/* Header styling */
+.game-header {
+  text-align: center;
+  padding: 0rem 1rem;
+  color: #fff;
+}
+
+/* Top section */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.game-logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+}
+
+.header-text .title {
+  font-size: 2.1rem;
+  font-weight: bold;
+  margin-bottom: 0.1rem;
+}
+
+.header-text .subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 0.2rem;
+}
+
+.header-text .club {
+  font-size: 1.1rem;
+}
+
+/* Legend section */
+
+
+
+/* Dots */
+.dot {
+  border-radius: 50%;
+}
+
+.pacman-dot {
+  width: 16px;
+  height: 16px;
+  background: #00f7ff; /* neon cyan */
+}
+
+.ghost-dot {
+  width: 16px;
+  height: 16px;
+  background: #ff2a9d; /* neon pink */
+}
+
+.small-dot {
+  width: 8px;
+  height: 8px;
+  background: #00f7ff;
+}
+
+/* Neon effects */
+.neon-text {
+  color: #00f7ff;
+  text-shadow: 0 0 5px #00f7ff, 0 0 10px #00f7ff, 0 0 20px #00f7ff;
+}
+
+.neon-text-purple {
+  color: #ff2a9d;
+  text-shadow: 0 0 5px #ff2a9d, 0 0 10px #ff2a9d, 0 0 20px #ff2a9d;
+}
+
+.neon-text-cyan {
+  color: #00ffe0;
+  text-shadow: 0 0 5px #00ffe0, 0 0 10px #00ffe0, 0 0 20px #00ffe0;
+}
+
+.neon-glow {
+  box-shadow: 0 0 8px rgba(0, 247, 255, 0.9), 0 0 20px rgba(0, 247, 255, 0.6);
+}
+
+.purple-glow {
+  box-shadow: 0 0 8px rgba(255, 42, 157, 0.9), 0 0 20px rgba(255, 42, 157, 0.6);
+}
